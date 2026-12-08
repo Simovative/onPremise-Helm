@@ -2,8 +2,56 @@ apiVersion: v1
 entries:
   academyfive:
   - apiVersion: v2
+    appVersion: V18.16.5-stable
+    created: "2026-12-08T10:21:03.467058418Z"
+    dependencies:
+    - condition: a5Chart.enabled
+      name: a5Chart
+      repository: file://./charts/a5Chart
+      version: 1.2.1
+    - condition: casChart.enabled
+      name: casChart
+      repository: file://./charts/casChart
+      version: 1.1.0
+    - condition: a5Ingress.enabled
+      name: a5Ingress
+      repository: file://./charts/a5Ingress
+      version: 1.0.0
+    - condition: secretChart.enabled
+      name: secretChart
+      repository: file://./charts/secretChart
+      version: 1.1.0
+    - condition: casIngress.enabled
+      name: casIngress
+      repository: file://./charts/casIngress
+      version: 1.0.0
+    - condition: sharedResourcesNginx.enabled
+      name: sharedResourcesNginx
+      repository: file://./charts/sharedResourcesNginx
+      version: 1.0.0
+    - condition: gotenbergChart.enabled
+      name: gotenbergChart
+      repository: file://./charts/gotenbergChart
+      version: 1.1.0
+    - condition: oasChart.enabled
+      name: oasChart
+      repository: file://./charts/oasChart
+      version: 1.1.0
+    - condition: n8nSsoProxyChart.enabled
+      name: n8nSsoProxyChart
+      repository: file://./charts/n8nSsoProxyChart
+      version: 1.0.0
+    description: A Helm chart for Kubernetes
+    digest: 3ef85231b8951ea659dd5fb326f4bbd8178d90b3ad56122e1c85362a5dbd8a2e
+    icon: https://test-version.academyfive.net/favicon.ico
+    name: academyfive
+    type: application
+    urls:
+    - https://simovative.github.io/onPremise-Helm/academyfive-18.16.5.tgz
+    version: 18.16.5
+  - apiVersion: v2
     appVersion: V18.16.2
-    created: "2026-12-07T16:26:16.007750765Z"
+    created: "2026-12-08T10:21:03.462964886Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -51,7 +99,7 @@ entries:
     version: 18.16.2
   - apiVersion: v2
     appVersion: V18.16.1
-    created: "2026-12-07T16:26:16.004867595Z"
+    created: "2026-12-08T10:21:03.459636093Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -99,7 +147,7 @@ entries:
     version: 18.16.1
   - apiVersion: v2
     appVersion: V18.15.15-stable
-    created: "2026-12-07T16:26:15.977819071Z"
+    created: "2026-12-08T10:21:03.420045212Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -147,7 +195,7 @@ entries:
     version: 18.15.15
   - apiVersion: v2
     appVersion: V18.15.12
-    created: "2026-12-07T16:26:15.974627814Z"
+    created: "2026-12-08T10:21:03.414828026Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -195,7 +243,7 @@ entries:
     version: 18.15.12
   - apiVersion: v2
     appVersion: V18.15.10-sec-stable
-    created: "2026-12-07T16:26:15.971404689Z"
+    created: "2026-12-08T10:21:03.409555039Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -243,7 +291,7 @@ entries:
     version: 18.15.10-sec
   - apiVersion: v2
     appVersion: V18.15.9
-    created: "2026-12-07T16:26:16.001891671Z"
+    created: "2026-12-08T10:21:03.456115964Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -291,7 +339,7 @@ entries:
     version: 18.15.9
   - apiVersion: v2
     appVersion: V18.15.8
-    created: "2026-12-07T16:26:15.999028152Z"
+    created: "2026-12-08T10:21:03.449817709Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -339,7 +387,7 @@ entries:
     version: 18.15.8
   - apiVersion: v2
     appVersion: V18.15.7
-    created: "2026-12-07T16:26:15.996020299Z"
+    created: "2026-12-08T10:21:03.446209739Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -387,7 +435,7 @@ entries:
     version: 18.15.7
   - apiVersion: v2
     appVersion: V18.15.6
-    created: "2026-12-07T16:26:15.991393878Z"
+    created: "2026-12-08T10:21:03.441585411Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -435,7 +483,7 @@ entries:
     version: 18.15.6
   - apiVersion: v2
     appVersion: V18.15.5
-    created: "2026-12-07T16:26:15.988535458Z"
+    created: "2026-12-08T10:21:03.437217048Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -483,7 +531,7 @@ entries:
     version: 18.15.5
   - apiVersion: v2
     appVersion: V18.15.4
-    created: "2026-12-07T16:26:15.985591287Z"
+    created: "2026-12-08T10:21:03.432886658Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -531,7 +579,7 @@ entries:
     version: 18.15.4
   - apiVersion: v2
     appVersion: V18.15.3
-    created: "2026-12-07T16:26:15.982380081Z"
+    created: "2026-12-08T10:21:03.425460241Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -579,7 +627,7 @@ entries:
     version: 18.15.3
   - apiVersion: v2
     appVersion: V18.15.1
-    created: "2026-12-07T16:26:15.967449959Z"
+    created: "2026-12-08T10:21:03.40347956Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -627,7 +675,7 @@ entries:
     version: 18.15.1
   - apiVersion: v2
     appVersion: V18.14.17-stable
-    created: "2026-12-07T16:26:15.940402076Z"
+    created: "2026-12-08T10:21:03.37865625Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -675,7 +723,7 @@ entries:
     version: 18.14.17
   - apiVersion: v2
     appVersion: V18.14.14-stable
-    created: "2026-12-07T16:26:15.936948446Z"
+    created: "2026-12-08T10:21:03.375459721Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -723,7 +771,7 @@ entries:
     version: 18.14.14
   - apiVersion: v2
     appVersion: V18.14.12-stable
-    created: "2026-12-07T16:26:15.933280201Z"
+    created: "2026-12-08T10:21:03.371707246Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -771,7 +819,7 @@ entries:
     version: 18.14.12
   - apiVersion: v2
     appVersion: V18.14.9-stable
-    created: "2026-12-07T16:26:15.960381185Z"
+    created: "2026-12-08T10:21:03.400035074Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -819,7 +867,7 @@ entries:
     version: 18.14.9
   - apiVersion: v2
     appVersion: V18.14.8
-    created: "2026-12-07T16:26:15.956925645Z"
+    created: "2026-12-08T10:21:03.394989794Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -867,7 +915,7 @@ entries:
     version: 18.14.8
   - apiVersion: v2
     appVersion: V18.14.7
-    created: "2026-12-07T16:26:15.953285692Z"
+    created: "2026-12-08T10:21:03.391321882Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -915,7 +963,7 @@ entries:
     version: 18.14.7
   - apiVersion: v2
     appVersion: V18.14.6
-    created: "2026-12-07T16:26:15.948936115Z"
+    created: "2026-12-08T10:21:03.386014624Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -962,7 +1010,7 @@ entries:
     version: 18.14.6
   - apiVersion: v2
     appVersion: V18.14.5
-    created: "2026-12-07T16:26:15.945298952Z"
+    created: "2026-12-08T10:21:03.38188173Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1009,7 +1057,7 @@ entries:
     version: 18.14.5
   - apiVersion: v2
     appVersion: V18.14.1-stable
-    created: "2026-12-07T16:26:15.929428563Z"
+    created: "2026-12-08T10:21:03.365436292Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1056,7 +1104,7 @@ entries:
     version: 18.14.1
   - apiVersion: v2
     appVersion: V18.13.17-stable
-    created: "2026-12-07T16:26:15.902977841Z"
+    created: "2026-12-08T10:21:03.338600716Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1104,7 +1152,7 @@ entries:
     version: 18.13.17
   - apiVersion: v2
     appVersion: V18.13.16
-    created: "2026-12-07T16:26:15.899575361Z"
+    created: "2026-12-08T10:21:03.331519829Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1152,7 +1200,7 @@ entries:
     version: 18.13.16
   - apiVersion: v2
     appVersion: V18.13.8
-    created: "2026-12-07T16:26:15.924467747Z"
+    created: "2026-12-08T10:21:03.361589975Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1199,7 +1247,7 @@ entries:
     version: 18.13.8
   - apiVersion: v2
     appVersion: V18.13.7-stable
-    created: "2026-12-07T16:26:15.921442894Z"
+    created: "2026-12-08T10:21:03.358700375Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1246,7 +1294,7 @@ entries:
     version: 18.13.7
   - apiVersion: v2
     appVersion: V18.13.6
-    created: "2026-12-07T16:26:15.918415891Z"
+    created: "2026-12-08T10:21:03.355583748Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1293,7 +1341,7 @@ entries:
     version: 18.13.6
   - apiVersion: v2
     appVersion: V18.13.5
-    created: "2026-12-07T16:26:15.914990561Z"
+    created: "2026-12-08T10:21:03.34957702Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1340,7 +1388,7 @@ entries:
     version: 18.13.5
   - apiVersion: v2
     appVersion: V18.13.4
-    created: "2026-12-07T16:26:15.910270809Z"
+    created: "2026-12-08T10:21:03.346107164Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1387,7 +1435,7 @@ entries:
     version: 18.13.4
   - apiVersion: v2
     appVersion: V18.13.3
-    created: "2026-12-07T16:26:15.906141506Z"
+    created: "2026-12-08T10:21:03.342316138Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1434,7 +1482,7 @@ entries:
     version: 18.13.3
   - apiVersion: v2
     appVersion: V18.13.1
-    created: "2026-12-07T16:26:15.895877197Z"
+    created: "2026-12-08T10:21:03.32796056Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1481,7 +1529,7 @@ entries:
     version: 18.13.1
   - apiVersion: v2
     appVersion: V18.13
-    created: "2026-12-07T16:26:15.890577613Z"
+    created: "2026-12-08T10:21:03.32437186Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1528,7 +1576,7 @@ entries:
     version: 18.13.0
   - apiVersion: v2
     appVersion: V18.12.8
-    created: "2026-12-07T16:26:15.887651522Z"
+    created: "2026-12-08T10:21:03.320275246Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1575,7 +1623,7 @@ entries:
     version: 18.12.8
   - apiVersion: v2
     appVersion: V18.12.7
-    created: "2026-12-07T16:26:15.884730801Z"
+    created: "2026-12-08T10:21:03.31610091Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1622,7 +1670,7 @@ entries:
     version: 18.12.7
   - apiVersion: v2
     appVersion: V18.12.6
-    created: "2026-12-07T16:26:15.881294991Z"
+    created: "2026-12-08T10:21:03.30996883Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1669,7 +1717,7 @@ entries:
     version: 18.12.6
   - apiVersion: v2
     appVersion: V18.12.5
-    created: "2026-12-07T16:26:15.878044714Z"
+    created: "2026-12-08T10:21:03.305546396Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1716,7 +1764,7 @@ entries:
     version: 18.12.5
   - apiVersion: v2
     appVersion: V18.12.2
-    created: "2026-12-07T16:26:15.873374173Z"
+    created: "2026-12-08T10:21:03.300711052Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1763,7 +1811,7 @@ entries:
     version: 18.12.2
   - apiVersion: v2
     appVersion: V18.12.1
-    created: "2026-12-07T16:26:15.868987336Z"
+    created: "2026-12-08T10:21:03.295580039Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1810,7 +1858,7 @@ entries:
     version: 18.12.1
   - apiVersion: v2
     appVersion: V18.11.30
-    created: "2026-12-07T16:26:15.837623327Z"
+    created: "2026-12-08T10:21:03.264091363Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1858,7 +1906,7 @@ entries:
     version: 18.11.30
   - apiVersion: v2
     appVersion: V18.11.29
-    created: "2026-12-07T16:26:15.827101502Z"
+    created: "2026-12-08T10:21:03.256851652Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1906,7 +1954,7 @@ entries:
     version: 18.11.29
   - apiVersion: v2
     appVersion: V18.11.28-stable
-    created: "2026-12-07T16:26:15.823015411Z"
+    created: "2026-12-08T10:21:03.252481891Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -1954,7 +2002,7 @@ entries:
     version: 18.11.28
   - apiVersion: v2
     appVersion: V18.11.27
-    created: "2026-12-07T16:26:15.818005393Z"
+    created: "2026-12-08T10:21:03.247186193Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2002,7 +2050,7 @@ entries:
     version: 18.11.27
   - apiVersion: v2
     appVersion: V18.11.26
-    created: "2026-12-07T16:26:15.811426217Z"
+    created: "2026-12-08T10:21:03.242985606Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2050,7 +2098,7 @@ entries:
     version: 18.11.26
   - apiVersion: v2
     appVersion: V18.11.25
-    created: "2026-12-07T16:26:15.806729746Z"
+    created: "2026-12-08T10:21:03.239245402Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2098,7 +2146,7 @@ entries:
     version: 18.11.25
   - apiVersion: v2
     appVersion: V18.11.24
-    created: "2026-12-07T16:26:15.801769269Z"
+    created: "2026-12-08T10:21:03.235038565Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2146,7 +2194,7 @@ entries:
     version: 18.11.24
   - apiVersion: v2
     appVersion: V18.11.23
-    created: "2026-12-07T16:26:15.796738471Z"
+    created: "2026-12-08T10:21:03.229156682Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2193,7 +2241,7 @@ entries:
     version: 18.11.23
   - apiVersion: v2
     appVersion: V18.11.22
-    created: "2026-12-07T16:26:15.791700683Z"
+    created: "2026-12-08T10:21:03.225747126Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2240,7 +2288,7 @@ entries:
     version: 18.11.22
   - apiVersion: v2
     appVersion: V18.11.21
-    created: "2026-12-07T16:26:15.786876268Z"
+    created: "2026-12-08T10:21:03.222552937Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2287,7 +2335,7 @@ entries:
     version: 18.11.21
   - apiVersion: v2
     appVersion: V18.11.20
-    created: "2026-12-07T16:26:15.784050679Z"
+    created: "2026-12-08T10:21:03.21904064Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2334,7 +2382,7 @@ entries:
     version: 18.11.20
   - apiVersion: v2
     appVersion: V18.11.19
-    created: "2026-12-07T16:26:15.777797519Z"
+    created: "2026-12-08T10:21:03.209060962Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2381,7 +2429,7 @@ entries:
     version: 18.11.19
   - apiVersion: v2
     appVersion: V18.11.18
-    created: "2026-12-07T16:26:15.773000535Z"
+    created: "2026-12-08T10:21:03.204629659Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2428,7 +2476,7 @@ entries:
     version: 18.11.18
   - apiVersion: v2
     appVersion: V18.11.17
-    created: "2026-12-07T16:26:15.769876201Z"
+    created: "2026-12-08T10:21:03.200564356Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2475,7 +2523,7 @@ entries:
     version: 18.11.17
   - apiVersion: v2
     appVersion: V18.11.15
-    created: "2026-12-07T16:26:15.766552593Z"
+    created: "2026-12-08T10:21:03.197178742Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2522,7 +2570,7 @@ entries:
     version: 18.11.15
   - apiVersion: v2
     appVersion: V18.11.14
-    created: "2026-12-07T16:26:15.7630265Z"
+    created: "2026-12-08T10:21:03.191831934Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2569,7 +2617,7 @@ entries:
     version: 18.11.14
   - apiVersion: v2
     appVersion: V18.11.9-stable
-    created: "2026-12-07T16:26:15.865811049Z"
+    created: "2026-12-08T10:21:03.289384167Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2616,7 +2664,7 @@ entries:
     version: 18.11.9
   - apiVersion: v2
     appVersion: V18.11.8-stable
-    created: "2026-12-07T16:26:15.86240246Z"
+    created: "2026-12-08T10:21:03.285141769Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2663,7 +2711,7 @@ entries:
     version: 18.11.8
   - apiVersion: v2
     appVersion: V18.11.7-stable
-    created: "2026-12-07T16:26:15.858809647Z"
+    created: "2026-12-08T10:21:03.281273781Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2710,7 +2758,7 @@ entries:
     version: 18.11.7
   - apiVersion: v2
     appVersion: V18.11.6
-    created: "2026-12-07T16:26:15.851784654Z"
+    created: "2026-12-08T10:21:03.277507926Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2757,7 +2805,7 @@ entries:
     version: 18.11.6
   - apiVersion: v2
     appVersion: V18.11.5
-    created: "2026-12-07T16:26:15.846313129Z"
+    created: "2026-12-08T10:21:03.273545866Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2804,7 +2852,7 @@ entries:
     version: 18.11.5
   - apiVersion: v2
     appVersion: V18.11.4
-    created: "2026-12-07T16:26:15.842194697Z"
+    created: "2026-12-08T10:21:03.267833147Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2851,7 +2899,7 @@ entries:
     version: 18.11.4
   - apiVersion: v2
     appVersion: V18.11.3
-    created: "2026-12-07T16:26:15.831161554Z"
+    created: "2026-12-08T10:21:03.260648357Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2898,7 +2946,7 @@ entries:
     version: 18.11.3
   - apiVersion: v2
     appVersion: V18.11.2
-    created: "2026-12-07T16:26:15.781183599Z"
+    created: "2026-12-08T10:21:03.213537727Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2945,7 +2993,7 @@ entries:
     version: 18.11.2
   - apiVersion: v2
     appVersion: V18.11.1
-    created: "2026-12-07T16:26:15.757654316Z"
+    created: "2026-12-08T10:21:03.188385157Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -2992,7 +3040,7 @@ entries:
     version: 18.11.1
   - apiVersion: v2
     appVersion: V18.11
-    created: "2026-12-07T16:26:15.754601923Z"
+    created: "2026-12-08T10:21:03.185173457Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3039,7 +3087,7 @@ entries:
     version: 18.11.0
   - apiVersion: v2
     appVersion: V18.10.17
-    created: "2026-12-07T16:26:15.724946935Z"
+    created: "2026-12-08T10:21:03.158855566Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3086,7 +3134,7 @@ entries:
     version: 18.10.17
   - apiVersion: v2
     appVersion: V18.10.15-stable
-    created: "2026-12-07T16:26:15.72130086Z"
+    created: "2026-12-08T10:21:03.155370009Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3133,7 +3181,7 @@ entries:
     version: 18.10.15
   - apiVersion: v2
     appVersion: V18.10.14-stable
-    created: "2026-12-07T16:26:15.718354558Z"
+    created: "2026-12-08T10:21:03.152127618Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3180,7 +3228,7 @@ entries:
     version: 18.10.14
   - apiVersion: v2
     appVersion: V18.10.11-stable
-    created: "2026-12-07T16:26:15.715036751Z"
+    created: "2026-12-08T10:21:03.148099217Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3227,7 +3275,7 @@ entries:
     version: 18.10.11
   - apiVersion: v2
     appVersion: V18.10.10-stable
-    created: "2026-12-07T16:26:15.71042204Z"
+    created: "2026-12-08T10:21:03.142594383Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3274,7 +3322,7 @@ entries:
     version: 18.10.10
   - apiVersion: v2
     appVersion: V18.10.9
-    created: "2026-12-07T16:26:15.750774027Z"
+    created: "2026-12-08T10:21:03.181974389Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3321,7 +3369,7 @@ entries:
     version: 18.10.9
   - apiVersion: v2
     appVersion: V18.10.8-stable
-    created: "2026-12-07T16:26:15.746282237Z"
+    created: "2026-12-08T10:21:03.177491364Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3368,7 +3416,7 @@ entries:
     version: 18.10.8
   - apiVersion: v2
     appVersion: V18.10.7
-    created: "2026-12-07T16:26:15.739935626Z"
+    created: "2026-12-08T10:21:03.174203373Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3415,7 +3463,7 @@ entries:
     version: 18.10.7
   - apiVersion: v2
     appVersion: V18.10.6
-    created: "2026-12-07T16:26:15.736828343Z"
+    created: "2026-12-08T10:21:03.170914851Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3462,7 +3510,7 @@ entries:
     version: 18.10.6
   - apiVersion: v2
     appVersion: V18.10.5
-    created: "2026-12-07T16:26:15.733720418Z"
+    created: "2026-12-08T10:21:03.167686042Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3509,7 +3557,7 @@ entries:
     version: 18.10.5
   - apiVersion: v2
     appVersion: V18.10.4
-    created: "2026-12-07T16:26:15.729939321Z"
+    created: "2026-12-08T10:21:03.164039121Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3556,7 +3604,7 @@ entries:
     version: 18.10.4
   - apiVersion: v2
     appVersion: V18.09.20-stable
-    created: "2026-12-07T16:26:16.237088014Z"
+    created: "2026-12-08T10:21:03.695598356Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3603,7 +3651,7 @@ entries:
     version: 18.9.20
   - apiVersion: v2
     appVersion: V18.09.19-stable
-    created: "2026-12-07T16:26:16.22999266Z"
+    created: "2026-12-08T10:21:03.687752727Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3650,7 +3698,7 @@ entries:
     version: 18.9.19
   - apiVersion: v2
     appVersion: V18.09.18-stable
-    created: "2026-12-07T16:26:16.223238051Z"
+    created: "2026-12-08T10:21:03.684160707Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3697,7 +3745,7 @@ entries:
     version: 18.9.18
   - apiVersion: v2
     appVersion: V18.09.16
-    created: "2026-12-07T16:26:16.220064756Z"
+    created: "2026-12-08T10:21:03.681167773Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3744,7 +3792,7 @@ entries:
     version: 18.9.16
   - apiVersion: v2
     appVersion: V18.09.15
-    created: "2026-12-07T16:26:16.21694755Z"
+    created: "2026-12-08T10:21:03.677893043Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3791,7 +3839,7 @@ entries:
     version: 18.9.15
   - apiVersion: v2
     appVersion: V18.09.14
-    created: "2026-12-07T16:26:16.213854306Z"
+    created: "2026-12-08T10:21:03.674330824Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3838,7 +3886,7 @@ entries:
     version: 18.9.14
   - apiVersion: v2
     appVersion: V18.09.13
-    created: "2026-12-07T16:26:16.21063896Z"
+    created: "2026-12-08T10:21:03.668608385Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3885,7 +3933,7 @@ entries:
     version: 18.9.13
   - apiVersion: v2
     appVersion: V18.09.12
-    created: "2026-12-07T16:26:16.205595722Z"
+    created: "2026-12-08T10:21:03.66557568Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3932,7 +3980,7 @@ entries:
     version: 18.9.12
   - apiVersion: v2
     appVersion: V18.09.11
-    created: "2026-12-07T16:26:16.202447676Z"
+    created: "2026-12-08T10:21:03.662481224Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -3979,7 +4027,7 @@ entries:
     version: 18.9.11
   - apiVersion: v2
     appVersion: V18.09.10
-    created: "2026-12-07T16:26:16.199032457Z"
+    created: "2026-12-08T10:21:03.659424119Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4026,7 +4074,7 @@ entries:
     version: 18.9.10
   - apiVersion: v2
     appVersion: V18.09.9
-    created: "2026-12-07T16:26:16.259869893Z"
+    created: "2026-12-08T10:21:03.716477686Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4073,7 +4121,7 @@ entries:
     version: 18.9.9
   - apiVersion: v2
     appVersion: V18.09.7
-    created: "2026-12-07T16:26:16.256337232Z"
+    created: "2026-12-08T10:21:03.713400951Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4120,7 +4168,7 @@ entries:
     version: 18.9.7
   - apiVersion: v2
     appVersion: V18.09.6
-    created: "2026-12-07T16:26:16.252795069Z"
+    created: "2026-12-08T10:21:03.710226892Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4167,7 +4215,7 @@ entries:
     version: 18.9.6
   - apiVersion: v2
     appVersion: V18.09.5
-    created: "2026-12-07T16:26:16.249330888Z"
+    created: "2026-12-08T10:21:03.70475879Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4214,7 +4262,7 @@ entries:
     version: 18.9.5
   - apiVersion: v2
     appVersion: V18.09.4
-    created: "2026-12-07T16:26:16.243596628Z"
+    created: "2026-12-08T10:21:03.701595793Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4261,7 +4309,7 @@ entries:
     version: 18.9.4
   - apiVersion: v2
     appVersion: V18.09.3
-    created: "2026-12-07T16:26:16.240362011Z"
+    created: "2026-12-08T10:21:03.698734623Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4308,7 +4356,7 @@ entries:
     version: 18.9.3
   - apiVersion: v2
     appVersion: V18.09.2
-    created: "2026-12-07T16:26:16.233677174Z"
+    created: "2026-12-08T10:21:03.69254764Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4355,7 +4403,7 @@ entries:
     version: 18.9.2
   - apiVersion: v2
     appVersion: V18.09.1
-    created: "2026-12-07T16:26:16.19582075Z"
+    created: "2026-12-08T10:21:03.655064117Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4402,7 +4450,7 @@ entries:
     version: 18.9.1
   - apiVersion: v2
     appVersion: V18.08.17-stable
-    created: "2026-12-07T16:26:16.171326491Z"
+    created: "2026-12-08T10:21:03.629013593Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4450,7 +4498,7 @@ entries:
     version: 18.8.17
   - apiVersion: v2
     appVersion: V18.08.16
-    created: "2026-12-07T16:26:16.16784016Z"
+    created: "2026-12-08T10:21:03.625601569Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4497,7 +4545,7 @@ entries:
     version: 18.8.16
   - apiVersion: v2
     appVersion: V18.08.12-stable
-    created: "2026-12-07T16:26:16.164615274Z"
+    created: "2026-12-08T10:21:03.622257285Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4544,7 +4592,7 @@ entries:
     version: 18.8.12
   - apiVersion: v2
     appVersion: V18.08.11-stable
-    created: "2026-12-07T16:26:16.161513908Z"
+    created: "2026-12-08T10:21:03.615870778Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4591,7 +4639,7 @@ entries:
     version: 18.8.11
   - apiVersion: v2
     appVersion: V18.08.9-stable
-    created: "2026-12-07T16:26:16.192547653Z"
+    created: "2026-12-08T10:21:03.649783901Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4638,7 +4686,7 @@ entries:
     version: 18.8.9
   - apiVersion: v2
     appVersion: V18.08.8-stable
-    created: "2026-12-07T16:26:16.187801979Z"
+    created: "2026-12-08T10:21:03.646722046Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4685,7 +4733,7 @@ entries:
     version: 18.8.8
   - apiVersion: v2
     appVersion: V18.08.6-stable
-    created: "2026-12-07T16:26:16.185055041Z"
+    created: "2026-12-08T10:21:03.643497926Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4732,7 +4780,7 @@ entries:
     version: 18.8.6
   - apiVersion: v2
     appVersion: V18.08.4-stable
-    created: "2026-12-07T16:26:16.1821064Z"
+    created: "2026-12-08T10:21:03.640371348Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4779,7 +4827,7 @@ entries:
     version: 18.8.4
   - apiVersion: v2
     appVersion: V18.08.3
-    created: "2026-12-07T16:26:16.179163348Z"
+    created: "2026-12-08T10:21:03.634929198Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4826,7 +4874,7 @@ entries:
     version: 18.8.3
   - apiVersion: v2
     appVersion: V18.08.2
-    created: "2026-12-07T16:26:16.175123908Z"
+    created: "2026-12-08T10:21:03.631820521Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4869,7 +4917,7 @@ entries:
     version: 18.8.2
   - apiVersion: v2
     appVersion: V18.08.1
-    created: "2026-12-07T16:26:16.155552784Z"
+    created: "2026-12-08T10:21:03.612936146Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4912,7 +4960,7 @@ entries:
     version: 18.8.1
   - apiVersion: v2
     appVersion: V18.08
-    created: "2026-12-07T16:26:16.152484461Z"
+    created: "2026-12-08T10:21:03.609993725Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -4955,7 +5003,7 @@ entries:
     version: 18.8.0
   - apiVersion: v2
     appVersion: V18.07.11-stable
-    created: "2026-12-07T16:26:16.126694738Z"
+    created: "2026-12-08T10:21:03.580738981Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5002,7 +5050,7 @@ entries:
     version: 18.7.11
   - apiVersion: v2
     appVersion: V18.07.8
-    created: "2026-12-07T16:26:16.149064541Z"
+    created: "2026-12-08T10:21:03.607278119Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5045,7 +5093,7 @@ entries:
     version: 18.7.8
   - apiVersion: v2
     appVersion: V18.07.7
-    created: "2026-12-07T16:26:16.145521838Z"
+    created: "2026-12-08T10:21:03.604588484Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5088,7 +5136,7 @@ entries:
     version: 18.7.7
   - apiVersion: v2
     appVersion: V18.07.6-stable
-    created: "2026-12-07T16:26:16.142365534Z"
+    created: "2026-12-08T10:21:03.599592225Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5131,7 +5179,7 @@ entries:
     version: 18.7.6
   - apiVersion: v2
     appVersion: V18.07.5
-    created: "2026-12-07T16:26:16.137940175Z"
+    created: "2026-12-08T10:21:03.595729338Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5174,7 +5222,7 @@ entries:
     version: 18.7.5
   - apiVersion: v2
     appVersion: V18.07.4
-    created: "2026-12-07T16:26:16.135031085Z"
+    created: "2026-12-08T10:21:03.592126007Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5217,7 +5265,7 @@ entries:
     version: 18.7.4
   - apiVersion: v2
     appVersion: V18.07.3
-    created: "2026-12-07T16:26:16.132379648Z"
+    created: "2026-12-08T10:21:03.58827065Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5260,7 +5308,7 @@ entries:
     version: 18.7.3
   - apiVersion: v2
     appVersion: V18.7.2
-    created: "2026-12-07T16:26:16.12957266Z"
+    created: "2026-12-08T10:21:03.584588028Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5303,7 +5351,7 @@ entries:
     version: 18.7.2
   - apiVersion: v2
     appVersion: V18.06.10-stable
-    created: "2026-12-07T16:26:16.090486664Z"
+    created: "2026-12-08T10:21:03.550761347Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5346,7 +5394,7 @@ entries:
     version: 18.6.10
   - apiVersion: v2
     appVersion: V18.06.9-stable
-    created: "2026-12-07T16:26:16.123126826Z"
+    created: "2026-12-08T10:21:03.575420293Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5389,7 +5437,7 @@ entries:
     version: 18.6.9
   - apiVersion: v2
     appVersion: V18.06.8
-    created: "2026-12-07T16:26:16.117317045Z"
+    created: "2026-12-08T10:21:03.572740529Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5432,7 +5480,7 @@ entries:
     version: 18.6.8
   - apiVersion: v2
     appVersion: V18.06.7
-    created: "2026-12-07T16:26:16.113402766Z"
+    created: "2026-12-08T10:21:03.569901569Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5475,7 +5523,7 @@ entries:
     version: 18.6.7
   - apiVersion: v2
     appVersion: V18.06.6
-    created: "2026-12-07T16:26:16.109443817Z"
+    created: "2026-12-08T10:21:03.567189074Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5518,7 +5566,7 @@ entries:
     version: 18.6.6
   - apiVersion: v2
     appVersion: V18.06.5
-    created: "2026-12-07T16:26:16.105514678Z"
+    created: "2026-12-08T10:21:03.564100818Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5561,7 +5609,7 @@ entries:
     version: 18.6.5
   - apiVersion: v2
     appVersion: V18.06.4
-    created: "2026-12-07T16:26:16.101838403Z"
+    created: "2026-12-08T10:21:03.559572882Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5604,7 +5652,7 @@ entries:
     version: 18.6.4
   - apiVersion: v2
     appVersion: V18.06.3
-    created: "2026-12-07T16:26:16.09651104Z"
+    created: "2026-12-08T10:21:03.55700167Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5647,7 +5695,7 @@ entries:
     version: 18.6.3
   - apiVersion: v2
     appVersion: V18.06.2
-    created: "2026-12-07T16:26:16.093498737Z"
+    created: "2026-12-08T10:21:03.554199602Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5690,7 +5738,7 @@ entries:
     version: 18.6.2
   - apiVersion: v2
     appVersion: V18.06.1
-    created: "2026-12-07T16:26:16.087769346Z"
+    created: "2026-12-08T10:21:03.546912759Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5733,7 +5781,7 @@ entries:
     version: 18.6.1
   - apiVersion: v2
     appVersion: V18.06
-    created: "2026-12-07T16:26:16.084778094Z"
+    created: "2026-12-08T10:21:03.542366734Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5776,7 +5824,7 @@ entries:
     version: 18.6.0
   - apiVersion: v2
     appVersion: V18.05.28-stable
-    created: "2026-12-07T16:26:16.067936148Z"
+    created: "2026-12-08T10:21:03.52535641Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5824,7 +5872,7 @@ entries:
     version: 18.5.28
   - apiVersion: v2
     appVersion: V18.05.26-stable
-    created: "2026-12-07T16:26:16.06171232Z"
+    created: "2026-12-08T10:21:03.522141861Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5872,7 +5920,7 @@ entries:
     version: 18.5.26
   - apiVersion: v2
     appVersion: V18.05.24
-    created: "2026-12-07T16:26:16.058387861Z"
+    created: "2026-12-08T10:21:03.518401756Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5919,7 +5967,7 @@ entries:
     version: 18.5.24
   - apiVersion: v2
     appVersion: V18.05.23
-    created: "2026-12-07T16:26:16.055251077Z"
+    created: "2026-12-08T10:21:03.515315121Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -5966,7 +6014,7 @@ entries:
     version: 18.5.23
   - apiVersion: v2
     appVersion: V18.05.22
-    created: "2026-12-07T16:26:16.052255404Z"
+    created: "2026-12-08T10:21:03.512233085Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6013,7 +6061,7 @@ entries:
     version: 18.5.22
   - apiVersion: v2
     appVersion: V18.05.20
-    created: "2026-12-07T16:26:16.049067889Z"
+    created: "2026-12-08T10:21:03.506406783Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6056,7 +6104,7 @@ entries:
     version: 18.5.20
   - apiVersion: v2
     appVersion: V18.05.19
-    created: "2026-12-07T16:26:16.044395517Z"
+    created: "2026-12-08T10:21:03.502209567Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6099,7 +6147,7 @@ entries:
     version: 18.5.19
   - apiVersion: v2
     appVersion: V18.05.18
-    created: "2026-12-07T16:26:16.040986177Z"
+    created: "2026-12-08T10:21:03.498305648Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6142,7 +6190,7 @@ entries:
     version: 18.5.18
   - apiVersion: v2
     appVersion: V18.05.17
-    created: "2026-12-07T16:26:16.037597168Z"
+    created: "2026-12-08T10:21:03.494514163Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6185,7 +6233,7 @@ entries:
     version: 18.5.17
   - apiVersion: v2
     appVersion: V18.05.16
-    created: "2026-12-07T16:26:16.033411594Z"
+    created: "2026-12-08T10:21:03.490759858Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6228,7 +6276,7 @@ entries:
     version: 18.5.16
   - apiVersion: v2
     appVersion: V18.05.15
-    created: "2026-12-07T16:26:16.029840332Z"
+    created: "2026-12-08T10:21:03.485952325Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6271,7 +6319,7 @@ entries:
     version: 18.5.15
   - apiVersion: v2
     appVersion: V18.05.14
-    created: "2026-12-07T16:26:16.023677874Z"
+    created: "2026-12-08T10:21:03.482990091Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6314,7 +6362,7 @@ entries:
     version: 18.5.14
   - apiVersion: v2
     appVersion: V18.05.13
-    created: "2026-12-07T16:26:16.021066287Z"
+    created: "2026-12-08T10:21:03.479980628Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6357,7 +6405,7 @@ entries:
     version: 18.5.13
   - apiVersion: v2
     appVersion: V18.05.12-stable
-    created: "2026-12-07T16:26:16.018047985Z"
+    created: "2026-12-08T10:21:03.477208111Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6400,7 +6448,7 @@ entries:
     version: 18.5.12
   - apiVersion: v2
     appVersion: V18.05.11
-    created: "2026-12-07T16:26:16.015401619Z"
+    created: "2026-12-08T10:21:03.474193406Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6443,7 +6491,7 @@ entries:
     version: 18.5.11
   - apiVersion: v2
     appVersion: V18.05.10-stable
-    created: "2026-12-07T16:26:16.012577249Z"
+    created: "2026-12-08T10:21:03.471260076Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6486,7 +6534,7 @@ entries:
     version: 18.5.10
   - apiVersion: v2
     appVersion: V18.05.9-stable
-    created: "2026-12-07T16:26:16.078999623Z"
+    created: "2026-12-08T10:21:03.539665979Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6529,7 +6577,7 @@ entries:
     version: 18.5.9
   - apiVersion: v2
     appVersion: V18.05.6
-    created: "2026-12-07T16:26:16.076322696Z"
+    created: "2026-12-08T10:21:03.536921431Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6572,7 +6620,7 @@ entries:
     version: 18.5.6
   - apiVersion: v2
     appVersion: V18.05.5-stable
-    created: "2026-12-07T16:26:16.073562867Z"
+    created: "2026-12-08T10:21:03.534107744Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6615,7 +6663,7 @@ entries:
     version: 18.5.5
   - apiVersion: v2
     appVersion: V18.05.4-stable
-    created: "2026-12-07T16:26:16.070745979Z"
+    created: "2026-12-08T10:21:03.530973316Z"
     dependencies:
     - condition: a5Chart.enabled
       name: a5Chart
@@ -6656,4 +6704,4 @@ entries:
     urls:
     - https://simovative.github.io/onPremise-Helm/academyfive-18.5.4.tgz
     version: 18.5.4
-generated: "2026-12-07T16:26:15.705679277Z"
+generated: "2026-12-08T10:21:03.138551431Z"
